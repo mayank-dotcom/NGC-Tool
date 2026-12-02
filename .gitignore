@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+electron/node_modules/
+electron/next-out/
+electron/dist/
+electron/.env
+.env
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
